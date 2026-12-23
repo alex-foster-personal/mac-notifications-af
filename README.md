@@ -4,6 +4,8 @@ A small command line tool that prints the records in the macOS Notification Cent
 
 Started Fri 6 Feb 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![One command lists made-up Mac notifications in a table, newest first, with the app, the title and the full message.](docs/demo.svg)
+
 ## Requirements
 
 - macOS. The tool looks for the database location used by macOS 15 (Sequoia) and later, then for the older location.
